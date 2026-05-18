@@ -60,7 +60,7 @@ jobs:
           VITE_MEDIA_URL: ${{ vars.VITE_MEDIA_URL }}
           VITE_VAPID_PUBLIC_KEY: ${{ vars.VAPID_PUBLIC_KEY }}
       - name: Deploy
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           workingDirectory: "cloudflare/apelsin-fe"
@@ -80,7 +80,7 @@ jobs:
         shell: bash
         working-directory: ./cloudflare/apelsin-api
       - name: Deploy
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           workingDirectory: "cloudflare/apelsin-api"
@@ -105,7 +105,7 @@ jobs:
         shell: bash
         working-directory: ./cloudflare/apelsin-media
       - name: Deploy
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           workingDirectory: "cloudflare/apelsin-media"
